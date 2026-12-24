@@ -1,5 +1,16 @@
 # limbdamage 0.13.3 — патч-ноут
 
+## Round 9 (R8-4): свои теги боссов/элит
+
+- `MobLimbHealing` переведён на `limbdamage:bosses` / `limbdamage:elites`; в jar добавлены
+  `data/limbdamage/tags/entity_type/bosses.json` и `elites.json` (перенесены из sjw_fixes 0.20.0).
+  LimbDamage больше не требует sjw_fixes для определения тира лечения.
+- Исправлены/перекомпилированы: `BleedingEffect`, `MobLimbHealing`, `MobLimbHealing$HealState`.
+  Jar SHA-256 `dcc5020f3eff55ff3ecc208e8e31cbe48d62cdaa45a9168dfc3ea2e172726c78`.
+- Патчи: `limbdamage-0.13.3-bleeding-parry.patch`,
+  `limbdamage-0.13.3-self-contained-tags.patch`.
+- Ветка `dev` (https://github.com/SaSOS3x/limbdamage); `main` — baseline.
+
 ## Что изменено
 
 Единственный изменённый класс: `com.mamoru.limbdamage.effect.BleedingEffect` (jar: 1 запись из 137).

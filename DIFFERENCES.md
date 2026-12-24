@@ -1,6 +1,8 @@
 # limbdamage 0.13.3 — различия с оригиналом
 
 Оригинал: `limbdamage-0.13.3+mc1.21.1.jar` (SHA-256 `b30a5886399d44cafd0483d59e1e74ad2bc838d33d77db491bf7d3400ac3c3a5`).
+Репозиторий: https://github.com/SaSOS3x/limbdamage — `main` (default) + `dev` (разработка;
+ветки `mamoru` здесь нет).
 
 ## Отличие
 
@@ -14,6 +16,20 @@
   идёт напрямую в здоровье, без `hurt()`, значит **без урона в стойку** и без побочных эффектов
   удара. Смерть обрабатывается так же, как в оригинальном bypass-пути.
 - Для не-парирующих сущностей и ванильного `isBlocking()` поведение не изменилось.
+
+## Round 9 (R8-4): LimbDamage больше не зависит от тегов sjw_fixes
+
+- `MobLimbHealing.tierOf` раньше читал `sjw_fixes:bosses` / `sjw_fixes:elites`; после удаления
+  sjw_fixes тиры лечения потерялись бы. Теперь он читает **`limbdamage:bosses`** и
+  **`limbdamage:elites`**.
+- В jar добавлены собственные теги `data/limbdamage/tags/entity_type/bosses.json` и
+  `elites.json` (значения перенесены из sjw_fixes 0.20.0: warlord, shinobi_lord, akugyo,
+  umi_bozu, warden, elder_guardian, #c:bosses; hitotsume_nyudo, yuki_onna, umi_nyobo, ikuchi,
+  omukade, ravager).
+- `sengoku:bosses|elites` по-прежнему проверяются (их в 2.1.5 нет, но поддержка сохранена).
+- Изменённые классы: `BleedingEffect`, `MobLimbHealing` (+ `MobLimbHealing$HealState`),
+  новые ресурсы-теги. Jar SHA-256 `dcc5020f3eff55ff3ecc208e8e31cbe48d62cdaa45a9168dfc3ea2e172726c78`.
+- Ветка `dev` (коммит после R8-4); `main` — исходный baseline.
 
 ## Чего нет в оригинале/патче
 

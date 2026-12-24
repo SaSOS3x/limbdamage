@@ -1,0 +1,16 @@
+﻿diff --git "a/F:\\DSH\\DSHWorkSpace\\sengoku_server_bug_fix\\tools\\work\\decompiled-addons\\limbdamage\\com\\mamoru\\limbdamage\\combat\\MobLimbHealing.java" "b/F:\\DSH\\DSHWorkSpace\\sengoku_server_bug_fix\\tools\\work\\addon-patches\\source\\limbdamage\\com\\mamoru\\limbdamage\\combat\\MobLimbHealing.java"
+index e24dd28..498ae05 100644
+--- "a/F:\\DSH\\DSHWorkSpace\\sengoku_server_bug_fix\\tools\\work\\decompiled-addons\\limbdamage\\com\\mamoru\\limbdamage\\combat\\MobLimbHealing.java"
++++ "b/F:\\DSH\\DSHWorkSpace\\sengoku_server_bug_fix\\tools\\work\\addon-patches\\source\\limbdamage\\com\\mamoru\\limbdamage\\combat\\MobLimbHealing.java"
+@@ -30,8 +30,8 @@ import net.minecraft.world.item.ItemStack;
+ import net.neoforged.neoforge.event.tick.EntityTickEvent.Post;
+ 
+ public final class MobLimbHealing {
+-   private static final TagKey<EntityType<?>> SJW_BOSSES = tag("sjw_fixes", "bosses");
+-   private static final TagKey<EntityType<?>> SJW_ELITES = tag("sjw_fixes", "elites");
++   private static final TagKey<EntityType<?>> SJW_BOSSES = tag("limbdamage", "bosses");
++   private static final TagKey<EntityType<?>> SJW_ELITES = tag("limbdamage", "elites");
+    private static final TagKey<EntityType<?>> SENGOKU_BOSSES = tag("sengoku", "bosses");
+    private static final TagKey<EntityType<?>> SENGOKU_ELITES = tag("sengoku", "elites");
+    private static final double COMBAT_RANGE_SQ = 1024.0;
+

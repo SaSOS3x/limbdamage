@@ -1,0 +1,10 @@
+{
+  "values": [
+    { "id": "sengoku:hitotsume_nyudo", "required": false },
+    { "id": "sengoku:yuki_onna", "required": false },
+    { "id": "sengoku:umi_nyobo", "required": false },
+    { "id": "sengoku:ikuchi", "required": false },
+    { "id": "sengoku:omukade", "required": false },
+    "minecraft:ravager"
+  ]
+}

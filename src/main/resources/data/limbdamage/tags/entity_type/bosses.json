@@ -1,0 +1,11 @@
+{
+  "values": [
+    { "id": "sengoku:warlord", "required": false },
+    { "id": "sengoku:shinobi_lord", "required": false },
+    { "id": "sengoku:akugyo", "required": false },
+    { "id": "sengoku:umi_bozu", "required": false },
+    "minecraft:warden",
+    "minecraft:elder_guardian",
+    { "id": "#c:bosses", "required": false }
+  ]
+}

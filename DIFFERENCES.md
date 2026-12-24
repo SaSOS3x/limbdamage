@@ -30,6 +30,8 @@
 - Изменённые классы: `BleedingEffect`, `MobLimbHealing` (+ `MobLimbHealing$HealState`),
   новые ресурсы-теги. Jar SHA-256 `dcc5020f3eff55ff3ecc208e8e31cbe48d62cdaa45a9168dfc3ea2e172726c78`.
 - Ветка `dev` (коммит после R8-4); `main` — исходный baseline.
+- Проверка: `mob-sweep` на новой сборке — `RESULT PASS`, 28 humanoid / 37 excluded / 0 failures;
+  summary байт-в-байт совпадает с Round 7 (`SHA-256 3729340F…`) — тиры и лечение сохранены.
 
 ## Чего нет в оригинале/патче
 
